@@ -8,7 +8,7 @@ const pages = [
   'thank-you/index.html'
 ];
 const marker = '<!-- sbt-ads-measurement-v1 -->';
-const tags = marker + '\n<link rel="stylesheet" href="/assets/ads-measurement.v1.css">\n<script defer src="/assets/ads-measurement.v1.js"></script>\n';
+const tags = marker + '\n<link rel="stylesheet" href="/assets/ads-measurement.v2.css">\n<script defer src="/assets/ads-measurement.v2.js"></script>\n';
 for (const page of pages) {
   const file = new URL('../' + page, import.meta.url);
   let html = await readFile(file, 'utf8');
